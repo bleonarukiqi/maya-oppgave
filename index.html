@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maya Oppgave</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #eef2f3, #dfe9f3);
+    }
+
+    header {
+      background: linear-gradient(135deg, #2c3e50, #4ca1af);
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 32px;
+    }
+
+    header p {
+      margin-top: 10px;
+      opacity: 0.9;
+    }
+
+    main {
+      max-width: 1100px;
+      margin: 30px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      margin-top: 0;
+      color: #2c3e50;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 12px 20px;
+      background: linear-gradient(135deg, #3498db, #6dd5fa);
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .button:hover {
+      transform: scale(1.05);
+      background: linear-gradient(135deg, #2980b9, #4facfe);
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 250px; /* mer liggende */
+      object-fit: cover;
+      border-radius: 12px;
+      box-shadow: 0 5px 12px rgba(0,0,0,0.15);
+      transition: 0.3s;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.03);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #555;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Maya Oppgave</h1>
+    <p>Laget av Bleona Rukiqi</p>
+  </header>
+
+  <main>
+    <h2>Maya-fil</h2>
+
+    <a class="button" href="https://drive.google.com/file/d/1apxbXMV_vAxahHCRvrepcntcNKco0lL2/view?usp=sharing" target="_blank">
+      Åpne Maya-filen
+    </a>
+
+    <h2>Bilder</h2>
+
+    <div class="gallery">
+      <img src="oblig1.jpg" alt="bilde 1">
+      <img src="oblig2.jpg" alt="bilde 2">
+      <img src="oblig3.jpg" alt="bilde 3">
+      <img src="oblig4.jpg" alt="bilde 4">
+      <img src="oblig5.jpg" alt="bilde 5">
+      <img src="oblig6.jpg" alt="bilde 6">
+    </div>
+  </main>
+
+  <footer>
+    <p>3D Modellering - Maya Oppgave</p>
+  </footer>
+
+</body>
+</html>
